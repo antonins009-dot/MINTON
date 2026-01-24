@@ -214,10 +214,12 @@ export const MENU: MenuItemTypes[] = [
 
 export const HORIZONTAL_MENU_ITEMS: MenuItemTypes[] = [
   {
-    key: 'index',
+    key: 'ventas',
     icon: 'ri-terminal-window-line',
     label: 'Ventas',
-    isTitle: true
+    url: '/ventas',
+    isTitle: false,
+
     // children: [
     //   {
     //     key: 'Ventas',
