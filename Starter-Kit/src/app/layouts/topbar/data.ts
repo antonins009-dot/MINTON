@@ -12,6 +12,7 @@ export interface ProfileMenuItem {
   icon: string;
   redirectTo?: string;
   action?:string;
+  target?: '_blank' | '_self'
   badge?: { variant: string; text: string };
 }
 
@@ -133,8 +134,8 @@ export const ProfileMenus: ProfileMenuItem[] = [
   {
     label: 'Términos y condiciones',
     icon: 'mdi mdi-file-document',
-    // badge: { variant: 'success', text: '3' },
-    redirectTo: '#',
+    redirectTo: '/terminos-condiciones',
+    target: '_blank'
   },
   {
     label: 'Cambiar Contrase&ntilde;a',

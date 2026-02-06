@@ -1,14 +1,6 @@
-import {
-  ApplicationConfig,
-  isDevMode,
-  provideZoneChangeDetection,
-} from '@angular/core'
-import {
-  provideRouter,
-  withInMemoryScrolling,
-  type InMemoryScrollingFeature,
-  type InMemoryScrollingOptions,
-} from '@angular/router'
+import {ApplicationConfig, isDevMode, provideZoneChangeDetection} from '@angular/core'
+import {provideRouter, withInMemoryScrolling, type InMemoryScrollingFeature, type InMemoryScrollingOptions,} from '@angular/router'
+import { provideHttpClient, withFetch } from '@angular/common/http' 
 
 import { routes } from './app.routes'
 import { provideStore } from '@ngrx/store'
@@ -27,6 +19,7 @@ export const appConfig: ApplicationConfig = {
   providers: [
     provideZoneChangeDetection({ eventCoalescing: true }),
     provideRouter(routes, inMemoryScrollingFeatures),
+    provideHttpClient(withFetch()), 
     provideStore(rootReducer),
     provideStoreDevtools({ maxAge: 25, logOnly: !isDevMode() }),
   ],

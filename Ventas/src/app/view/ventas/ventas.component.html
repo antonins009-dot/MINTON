@@ -1,0 +1,58 @@
+<!-- ventas.component.html -->
+<div class="">
+  <div class="row">
+    <div class="col-12">
+      <div class="card">
+        <div class="card-header">
+          
+          <!-- ✅ BOTONES DINÁMICOS CON RouterLink -->
+          <div class="row">
+              <div class="col-md-2 mb-2" *ngFor="let item of menuItems">
+                  <a [routerLink]="item.url" 
+                     class="btn btn-primary w-100" 
+                     role="button"
+                     routerLinkActive="active">
+                    {{ item.label }}
+                  </a>
+              </div>
+          </div>
+        </div>
+        
+        <div class="card-body">
+          <div class="table-responsive mt-4">
+            <table class="table table-striped table-hover">
+              <thead class="table-dark">
+                <tr>
+                  <th>ID</th>
+                  <th>Cliente</th>
+                  <th>Producto</th>
+                  <th>Total</th>
+                  <th>Estado</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr *ngFor="let venta of ventas">
+                  <td>{{ venta.id }}</td>
+                  <td>{{ venta.cliente }}</td>
+                  <td>{{ venta.producto }}</td>
+                  <td>{{ venta.total | currency }}</td>
+                  <td>
+                    <span class="badge bg-success">{{ venta.estado }}</span>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="alert alert-info alert-dismissible fade show mt-3" role="alert">
+            <i class="bi bi-info-circle me-2"></i>
+            <strong>¡Éxito!</strong> Los estilos de Minton están funcionando correctamente.
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<router-outlet />

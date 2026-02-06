@@ -1,0 +1,30 @@
+// horizontal.component.scss (HOST)
+#wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+
+  .content-page {
+    flex: 1;
+  }
+
+  // ✅ Cuando el nav está oculto
+  &.hide-nav {
+    // Eliminar espacios del contenedor principal
+    .content-page {
+      margin-top: 0 !important;
+      padding-top: 0 !important;
+    }
+
+    // Eliminar espacios del content
+    .content {
+      padding-top: 10px !important;
+      margin-top: 0 !important;
+    }
+
+    // Ocultar page-title-box si existe en los remotes
+    ::ng-deep .page-title-box {
+      display: none !important;
+    }
+  }
+}

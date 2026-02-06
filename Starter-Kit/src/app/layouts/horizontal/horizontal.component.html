@@ -1,17 +1,15 @@
-<div id="wrapper">
+<div id="wrapper" [class.hide-nav]="!showHorizontalNav">
   <app-topbar
     (settingButtonClicked)="onSettingsButtonClicked()"
     (mobileMenuButtonClicked)="onToggleMobileMenu()"
   />
 
-  <app-horizontal-nav />
+  <!-- ✅ Esto ya funciona perfecto: cuando false, NO existe en el DOM -->
+  <app-horizontal-nav *ngIf="showHorizontalNav" />
 
   <div class="content-page">
     <div class="content">
-      <!-- Start Content-->
-      <div class="container-fluid">
-        <router-outlet />
-      </div>
+      <router-outlet />
     </div>
     <app-footer />
   </div>

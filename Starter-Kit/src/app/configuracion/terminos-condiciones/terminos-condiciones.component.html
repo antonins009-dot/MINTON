@@ -1,0 +1,139 @@
+<div class="container-fluid">
+  <div class="row">
+    <div class="col-12">
+      <div class="page-title-box d-flex justify-content-between align-items-center mb-3">
+        <h4 class="mb-0">
+          <a href="javascript:void(0)" (click)="volver()" class="text-decoration-none">
+            <i class="fa fa-arrow-left me-2"></i>
+          </a>
+          Términos y Condiciones
+        </h4>
+        <div class="btn-group">
+          <button class="btn btn-outline-primary btn-sm" (click)="verPDF()">
+            <i class="mdi mdi-eye me-1"></i> Ver PDF
+          </button>
+          <button class="btn btn-primary btn-sm" (click)="descargarPDF()">
+            <i class="mdi mdi-download me-1"></i> Descargar
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="row justify-content-center">
+    <div class="col-md-10">
+      <div class="card">
+        <div class="card-body p-4" id="terminos-content">
+          
+          <!-- HEADER -->
+          <p class="text-center fw-bold mb-4" style="text-decoration: underline;">
+            TÉRMINOS Y CONDICIONES DE USO
+          </p>
+
+          <!-- INTRODUCCIÓN -->
+          <p class="text-justify mb-3">
+            Conste por el presente documento, los Términos y Condiciones que son parte del 
+            Contrato que celebran de una parte <strong>RAPIFAC S.A.</strong>, con RUC N° 20600598334, 
+            a quien en adelante se le denominará <strong>RAPIFAC</strong> y de la otra parte el 
+            contratante, a quien en adelante se le denominará <strong>EL CLIENTE</strong>, cuyos 
+            datos generales de Ley se establecen en el contrato.
+          </p>
+
+          <!-- CLÁUSULAS GENERALES -->
+          <h5 class="fw-bold mt-4 mb-3">CLÁUSULAS GENERALES:</h5>
+
+          <!-- 1. DEFINICIONES -->
+          <h6 class="fw-bold mt-3 mb-2">1. DEFINICIONES</h6>
+          
+          <p class="mb-2">
+            <strong>CONTRATO:</strong> Documento firmado por <strong>EL CLIENTE</strong>, 
+            en el cual se establecen las condiciones específicas de <strong>EL SERVICIO</strong>.
+          </p>
+
+          <p class="mb-2">
+            <strong>RAPIFAC:</strong> Es una compañía tecnológica, cuya actividad principal 
+            es el desarrollo y gestión de una plataforma tecnológica, <strong>Autorizado por 
+            SUNAT</strong> como Proveedor de Servicios Electrónicos mediante <strong>Resolución 
+            de Intendencia Nro. 094 005 000 1933</strong>, encargado de brindar EL SERVICIO.
+          </p>
+
+          <p class="mb-2">
+            <strong>EL SERVICIO:</strong> Hace referencia al sistema disponible en 
+            <a href="https://www.rapifac.com/" target="_blank">WWW.RAPIFAC.COM</a> o instalada 
+            en el hardware de <strong>EL CLIENTE</strong>, mediante este modelo <strong>EL CLIENTE</strong> 
+            accede vía Internet desde un equipo o dispositivo a los datos y el soporte lógico 
+            alojados en los servidores virtuales de <strong>RAPIFAC</strong> para la generación 
+            de comprobantes electrónicos, registro de operaciones y otras funciones del sistema.
+          </p>
+
+          <p class="mb-2">
+            <strong>OSE:</strong> Operador de Servicios Electrónicos autorizado por SUNAT para 
+            realizar la comprobación informática del documento electrónico y emitir la CDR.
+          </p>
+
+          <p class="mb-2">
+            <strong>COMPROBANTE ELECTRÓNICO:</strong> Se refiere a: Factura Electrónica, Boleta 
+            de Venta Electrónica, Nota de Crédito Electrónica y Nota Débito, Guía de Remisión 
+            Electrónica Remitente, Resúmenes de Boleta de Venta, Comunicaciones de Baja, entre 
+            otros documentos electrónicos autorizados por SUNAT.
+          </p>
+
+          <p class="mb-2">
+            <strong>XML:</strong> Extensible Markup Language que permite el intercambio de datos. 
+            En este contrato el XML se refiere al documento electrónico generado y firmado con el 
+            Certificado Digital conforme a la Resolución de Superintendencia N° 097 – 2012/SUNAT 
+            y modificatorias.
+          </p>
+
+          <p class="mb-2">
+            <strong>CDR:</strong> Constancia de Recepción del documento electrónico que será 
+            remitida por la SUNAT o el OSE con los siguientes estados: Aceptada o Rechazada.
+          </p>
+
+          <p class="mb-2">
+            <strong>TOKEN:</strong> Cadena de caracteres proporcionado por <strong>RAPIFAC</strong> 
+            para la autenticación en el SERVICIO.
+          </p>
+
+          <p class="mb-2">
+            <strong>CERTIFICADO DIGITAL:</strong> Archivo que vincula una Clave Pública y una 
+            Clave Privada protegido por una contraseña. El cual contiene la firma digital, 
+            mecanismo criptográfico que permite al receptor de un mensaje firmado digitalmente 
+            determinar la entidad originadora de dicho mensaje.
+          </p>
+
+          <p class="mb-2">
+            <strong>ADMINISTRADOR:</strong> Persona responsable designado por <strong>EL CLIENTE</strong> 
+            para el uso del TOKEN, custodia del Certificado Digital y la administración de la 
+            CUENTA de <strong>EL CLIENTE</strong>.
+          </p>
+
+          <p class="mb-3">
+            <strong>CUENTA:</strong> Sitio donde se alojan datos de <strong>EL CLIENTE</strong>, 
+            al cual tienen acceso los usuarios creados y autorizados por el <strong>ADMINISTRADOR</strong>.
+          </p>
+
+          <!-- 2. OBJETO DEL SERVICIO -->
+          <h6 class="fw-bold mt-3 mb-2">2. OBJETO DEL SERVICIO</h6>
+          
+          <p class="mb-3 text-justify">
+            Por el presente documento <strong>RAPIFAC</strong> se compromete con <strong>EL CLIENTE</strong> 
+            a prestarle en forma permanente y continua durante la vigencia del contrato <strong>EL SERVICIO</strong>, 
+            actividad que comprende la emisión y generación de los XML, PDF de los comprobantes electrónicos, 
+            envío a la SUNAT de un ejemplar del XML, recepción de la CDR que envíe la SUNAT o el OSE contratada 
+            por <strong>EL CLIENTE</strong>, publicación durante un año del XML y PDF de los comprobantes 
+            emitidos por EL SERVICIO en la página web <a href="https://www.rapifac.com/" target="_blank">WWW.RAPIFAC.COM</a>.
+          </p>
+
+          <!-- Continúa con el resto de las secciones... -->
+          
+          <!-- FOOTER -->
+          <div class="mt-5 pt-3 border-top text-end">
+            <p class="text-muted small mb-0">Última actualización: 02/09/2021</p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

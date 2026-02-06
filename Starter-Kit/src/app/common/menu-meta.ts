@@ -214,10 +214,12 @@ export const MENU: MenuItemTypes[] = [
 
 export const HORIZONTAL_MENU_ITEMS: MenuItemTypes[] = [
   {
-    key: 'index',
+    key: 'ventas',
     icon: 'ri-terminal-window-line',
     label: 'Ventas',
-    isTitle: true
+    url: '/ventas',
+    isTitle: false,
+
     // children: [
     //   {
     //     key: 'Ventas',
@@ -228,46 +230,48 @@ export const HORIZONTAL_MENU_ITEMS: MenuItemTypes[] = [
     // ],
   },
   {
-    key: 'Compras',
+    key: 'compras',
     icon: 'ri-terminal-window-line',
     label: 'Compras',
-    isTitle: true,
-    children: [
-      {
-        key: 'Compras',
-        label: 'Compras',
-        url: '/',
-        parentKey: 'index',
-      },
-    ],
+    url:'/compras',
+    isTitle: false,
+    // children: [
+    //   {
+    //     key: 'Compras',
+    //     label: 'Compras',
+    //     url: '/',
+    //     parentKey: 'index',
+    //   },
+    // ],
   },
   {
-    key: 'Inventario',
+    key: 'inventario',
     icon: 'ri-terminal-window-line',
     label: 'Inventario',
-    isTitle: true,
-    children: [
-      {
-        key: 'Inventario',
-        label: 'Inventario',
-        url: '/',
-        parentKey: 'index',
-      },
-    ],
+    url:'/inventario',
+    isTitle: false,
+    // children: [
+    //   {
+    //     key: 'Inventario',
+    //     label: 'Inventario',
+    //     url: '/',
+    //     parentKey: 'index',
+    //   },
+    // ],
   },
   {
     key: 'CajaBanco',
     icon: 'ri-terminal-window-line',
     label: 'Caja y bancos',
     isTitle: true,
-    children: [
-      {
-        key: 'CajaBanco',
-        label: 'Caja y Banco',
-        url: '/',
-        parentKey: 'index',
-      },
-    ],
+    // children: [
+    //   {
+    //     key: 'CajaBanco',
+    //     label: 'Caja y Banco',
+    //     url: '/',
+    //     parentKey: 'index',
+    //   },
+    // ],
   },
   {
     key: 'Contabilidad',

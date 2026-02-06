@@ -80,32 +80,33 @@
 </div>
 
 <ng-template #supportModal let-modal>
-  <!-- VERSIÓN ENTERPRISE TOP LEVEL -->
-  <div class="modal-header border-0 pb-0">
+  <div class="modal-content">
+<!-- VERSIÓN ENTERPRISE TOP LEVEL -->
+  <div class="modal-header">
     <button
       type="button"
       class="btn-close"
       (click)="modal.close()"
       aria-label="Close"
     ></button>
+    <!-- <h4 class="text-center">Soporte Lunes a Sabado</h4> -->
   </div>
   
-  <div class="modal-body px-4 pt-2 pb-4">
-    <!-- Hero Section -->
-    <div class="text-center mb-4">
-      <div class="support-icon-wrapper mb-3">
-        <i class="mdi mdi-headset" style="font-size: 48px; color: #0066cc;"></i>
-      </div>
-      <h3 class="fw-bold mb-2">¿Cómo podemos ayudarte?</h3>
+  <div class="modal-body">
+   <div class="card">
+    <div class="card-body">
+ <!-- Hero Section -->
+    <div class="text-center mb-1">
+      <h3 class="fw-bold my-1">¿Cómo podemos ayudarte?</h3>
       <p class="text-muted mb-0">Nuestro equipo está disponible para asistirte</p>
     </div>
 
     <!-- Status Banner -->
-    <div class="status-banner mb-4">
+    <div class="status-banner mb-2">
       <div class="d-flex align-items-center justify-content-between p-3 rounded-3" 
            style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
         <div class="d-flex align-items-center text-white">
-          <div class="status-pulse me-3">
+          <div class="status-pulse me-1">
             <span class="pulse-dot"></span>
           </div>
           <div>
@@ -120,26 +121,30 @@
     </div>
 
     <!-- Quick Actions Grid -->
-    <div class="row g-3 mb-4">
+    <div class="row g-2 mb-2">
       <!-- Soporte Técnico -->
       <div class="col-12">
         <div class="support-card h-100 p-3 border rounded-3 hover-lift">
-          <div class="d-flex align-items-start">
-            <div class="icon-box rounded-circle d-flex align-items-center justify-content-center me-3"
-                 style="width: 48px; height: 48px; background: #e3f2fd;">
-              <i class="mdi mdi-tools text-primary" style="font-size: 24px;"></i>
+          <div class="row align-items-center g-3">
+            <div class="col-2 col-md-1">
+              <div class="icon-box rounded-circle d-flex align-items-center justify-content-center mx-auto"
+                  style="width: 48px; height: 48px; background: #e3f2fd;">
+                <i class="mdi mdi-tools text-primary" style="font-size: 24px;"></i>
+              </div>
             </div>
-            <div class="flex-grow-1">
-              <h6 class="fw-semibold mb-1">Soporte Técnico</h6>
-              <p class="text-muted small mb-3">Asistencia técnica especializada</p>
-              <div class="d-flex flex-wrap gap-2">
+            <div class="col-10 col-md-5">
+              <h5 class="fw-semibold mb-1">Soporte Técnico</h5>
+              <p class="text-muted small mb-0">Asistencia técnica especializada</p>
+            </div>
+            <div class="col-12 col-md-6 text-md-end">
+              <div class="d-flex flex-wrap gap-2 justify-content-md-end">
                 <a href="https://wa.me/517484538" 
-                   class="btn btn-sm btn-outline-success d-flex align-items-center"
-                   target="_blank">
+                  class="btn btn-sm btn-outline-success d-flex align-items-center"
+                  target="_blank">
                   <i class="mdi mdi-whatsapp me-1"></i> 01 7484538
                 </a>
                 <a href="mailto:soporte@rapifac.com" 
-                   class="btn btn-sm btn-outline-primary d-flex align-items-center">
+                  class="btn btn-sm btn-outline-primary d-flex align-items-center">
                   <i class="mdi mdi-email me-1"></i> Email
                 </a>
               </div>
@@ -147,26 +152,33 @@
           </div>
         </div>
       </div>
-
       <!-- Pagos -->
       <div class="col-12">
         <div class="support-card h-100 p-3 border rounded-3 hover-lift">
-          <div class="d-flex align-items-start">
-            <div class="icon-box rounded-circle d-flex align-items-center justify-content-center me-3"
-                 style="width: 48px; height: 48px; background: #fff3e0;">
+          <div class="row align-items-center g-3">
+            <div class="col-2 col-md-1">
+              <div class="icon-box rounded-circle d-flex align-items-center justify-content-center me-3"
+                style="width: 48px; height: 48px; background-color:#fff3e0;"
+              >
               <i class="mdi mdi-credit-card text-warning" style="font-size: 24px;"></i>
+              </div>
             </div>
-            <div class="flex-grow-1">
-              <h6 class="fw-semibold mb-1">Pagos y Facturación</h6>
-              <p class="text-muted small mb-3">Envía tu voucher + número de RUC</p>
-              <div class="d-flex flex-wrap gap-2">
-                <a href="https://wa.me/51936382618" 
-                   class="btn btn-sm btn-outline-success d-flex align-items-center"
-                   target="_blank">
-                  <i class="mdi mdi-whatsapp me-1"></i> 936 382 618
+            <div class="col-10 col-md-5 ">
+              <h5 class="fw-semibold mb-1">Pagos y Facturacion</h5>
+              <p class="text-muted small wb-0">Envia tu vaucher + número de RUC</p>
+            </div>
+            <div class="col-10 col-md-6 text-md-end">
+              <div class="d-flex flex-wrap gap-2 justify-content-md-end">
+                <a
+                  href="https://wa.me/51936382618"
+                    class="btn btn-sm btn-outline-success d-flex align-items-center"
+                    target="_blank"
+                    >
+                    <i class="mdi mdi-whatsapp me-1"></i> 936 382 618
                 </a>
-                <a href="mailto:pagos@rapifac.com" 
-                   class="btn btn-sm btn-outline-primary d-flex align-items-center">
+                <a href="mailto:pagos@rapifac.com"
+                  class="btn btn-sm btn-outline-primary d-flex align-items-center"
+                  >
                   <i class="mdi mdi-email me-1"></i> Email
                 </a>
               </div>
@@ -179,14 +191,18 @@
       <div class="col-12">
         <div class="support-card h-100 p-3 border rounded-3 hover-lift">
           <div class="d-flex align-items-start">
-            <div class="icon-box rounded-circle d-flex align-items-center justify-content-center me-3"
-                 style="width: 48px; height: 48px; background: #f3e5f5;">
-              <i class="mdi mdi-store text-purple" style="font-size: 24px;"></i>
+            <div class="col-2 col-md-1">
+              <div class="icon-box rounded-circle d-flex align-items-center justify-content-center mx-auto"
+                  style="width: 48px; height: 48px; background: #f3e5f5;">
+                <i class="mdi mdi-store text-purple" style="font-size: 24px;"></i>
+              </div>
             </div>
-            <div class="flex-grow-1">
-              <h6 class="fw-semibold mb-1">Ventas</h6>
+            <div class="col-10 col-md-5">
+               <h5 class="fw-semibold mb-1">Ventas</h5>
               <p class="text-muted small mb-3">Nuevos usuarios, locales y descuentos</p>
-              <div class="d-flex flex-wrap gap-2">
+            </div>
+            <div class="col-10 col-md-6 text-md-end">
+              <div class="d-flex flex-wrap gap-2 justify-content-md-end">
                 <a href="https://wa.me/51955114219" 
                    class="btn btn-sm btn-outline-success d-flex align-items-center"
                    target="_blank">
@@ -198,6 +214,7 @@
                 </a>
               </div>
             </div>
+         
           </div>
         </div>
       </div>
@@ -240,9 +257,12 @@
         Respuesta promedio en menos de 2 horas
       </p>
     </div>
+    </div>
+   </div>
+  </div>
   </div>
 </ng-template>
-<style>
+<!-- <style>
 .hover-lift {
   transition: all 0.3s ease;
   cursor: default;
@@ -300,4 +320,4 @@
 .text-purple {
   color: #9c27b0;
 }
-</style>
+</style> -->

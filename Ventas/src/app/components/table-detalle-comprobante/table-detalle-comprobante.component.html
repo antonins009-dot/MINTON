@@ -1,0 +1,68 @@
+<div class="table-responsive border-bottom px-0">
+  <table class="table table-striped table-hover dt-responsive overflow-auto nowrap w-100">
+    <thead>
+      <tr class="table-light">
+        <th id="EncabezadoInicial"><span class="d-none d-lg-block">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+        <th id="EncabezadoDescripcion" class="text-start">Descripción</th>
+        <th id="EncabezadoStock" class="d-none d-lg-table-cell text-center">Stock</th>
+        <th id="EncabezadoCantidad" class="celularEncabezado text-center"><span class="d-none d-lg-block">Cantidad</span><span class="d-block d-lg-none">Cant</span></th>
+        <th id="EncabezadoUnidadMedida" class="celularEncabezado d-none d-lg-table-cell text-center"><span class="d-none d-xxl-block">Uni. Med.</span><span class="d-block d-xxl-none">U.M.</span></th>
+        <th id="EncabezadoPrecioUnitario" class="celularEncabezado text-center">P.U.</th>
+        <th id="EncabezadoPeso" class="celularEncabezado text-center">Peso</th>
+        <th id="EncabezadoDescuentoItemMonto" class="text-center px-0">Desc (M)</th>
+        <th id="EncabezadoDescuentoItemPorcentaje" class="text-center"><span class="d-none d-xl-block">Desc %</span><span class="d-block d-xl-none">Desc%</span></th>
+        <th id="EncabezadoValorVenta" class="d-none d-lg-table-cell text-center">Venta</th>
+        <th id="EncabezadoGanancia" class="d-none text-center">Ganancia</th>
+        <th id="EncabezadoCompra" class="d-none d-lg-table-cell text-center">Compra</th>
+        <th id="EncabezadoIGV" class="d-none d-lg-table-cell text-center">IGV</th>
+        <th id="EncabezadoImporteTotal" class="celularEncabezado d-sm-table-cell text-center">Importe</th>
+        <th id="EncabezadoPesoTotal" class="text-center">Peso Total</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+
+
+
+
+<div class="table-responsive ">
+  <table class="table table-bordered table-hover">
+    <thead class="table-light">
+      <tr>
+        <th>Producto</th>
+        <th>Cantidad</th>
+        <th>Precio Unit.</th>
+        <th>Total</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let item of items">
+        <td>{{ item.producto }}</td>
+        <td>{{ item.cantidad }}</td>
+        <td>{{ item.precio | currency }}</td>
+        <td>{{ item.total | currency }}</td>
+        <td>
+          <button class="btn btn-sm btn-danger">
+            <i class="mdi mdi-delete"></i>
+          </button>
+        </td>
+      </tr>
+      <tr *ngIf="items.length === 0">
+        <td colspan="5" class="text-center text-muted">
+          No hay productos agregados
+        </td>
+      </tr>
+    </tbody>
+  </table>
+  
+  <button class="btn btn-primary">
+    <i class="mdi mdi-plus"></i> Agregar Producto
+  </button>
+</div>

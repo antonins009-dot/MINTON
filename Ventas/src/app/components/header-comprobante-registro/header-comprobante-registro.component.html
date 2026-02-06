@@ -1,0 +1,170 @@
+<!-- Primera Fila -->
+
+<div class="row mb-sm-2">
+    <div class="col-12 col-sm-6 col-md-2 col-lg-3 col-xl-3">
+        <div class="row">
+            <label class="col-12 col-lg-12 col-xl-auto col-xl-6 col-form-label text-left text-truncate">
+                <span class="d-block d-xl-none d-xxl-block">Tipo Comprobante:</span>
+                <span class="d-none d-xl-block d-xxl-none title-case">COMPROBANTE:</span>
+            </label>
+            <div class="col ml-lg-1">
+                <select [(ngModel)]="tipoDocumento" class="form-select text-left">
+                    <option value="01">Factura</option>
+                    <option value="03">Boleta</option>
+                    <option value="07">Nota de credito</option>
+                    <option value="08">Nota de debito</option>
+                    <option value="09">Guia remitente</option>
+                    <option value="31">Guia transportista</option>
+                    <option value="98">Cotizacion</option>
+                    <option value="99">Orden</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md col-lg col-xl-3 d-none d-sm-block">
+        <div class="row">
+            <div class="col-12 col-lg-12 col-md-12 col-sm-12 col-xl-5 col-xxl-5 pe-md-0 me-md-0">
+                <label class="col-form-label text-left mr-lg-0 pr-lg-0 title-case">DOCUMENTO:</label>
+            </div>
+            <div class="col-12 col-lg col-md col-sm-12 py-md-0 my-md-0 px-xl-0">
+                <div class="col input-group p-lg-0">
+                    <input type="text" 
+                           [(ngModel)]="serie"
+                           class="form-control text-uppercase text-left" 
+                           placeholder="Serie" 
+                           maxlength="4" />
+                    <span class="input-group-text px-1">-</span>
+                    <input type="text" 
+                           [(ngModel)]="correlativo"
+                           class="form-control text-uppercase text-right" 
+                           placeholder="Correlativo" 
+                           maxlength="10" />
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-6 col-sm col-md-2">
+        <div class="row">
+            <label class="col-12 col-lg-12 col-xl-auto col-xxl col-form-label text-left title-case">MONEDA:</label>
+            <div class="col ml-md-1">
+                <select [(ngModel)]="moneda" class="form-select text-left">
+                    <option value="PEN">Soles</option>
+                    <option value="USD">Dolares</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-6 col-sm col-md-2">
+        <div class="row">
+            <label class="col-12 col-lg-12 col-xl-auto col-xxl col-form-label text-left title-case">FECHA:</label>
+            <div class="col ml-md-1">
+                <input type="date" 
+                       [(ngModel)]="fechaEmision"
+                       class="form-control" />
+            </div>
+        </div>
+    </div>
+
+    <div class="col col-sm-6 col-md-3 col-xl-2 mt-2 mt-sm-0 ps-sm-2">
+        <button type="button" 
+                (click)="abrirModalRecuperar()"
+                class="btn btn-primary col w-100 text-truncate">
+            <span class="d-md-none d-lg-none d-xl-none d-xxl-block">Recuperar Comprobante</span>
+            <span class="d-none d-md-block d-lg-block d-xl-block d-xxl-none">Recuperar</span>
+        </button>
+    </div>
+
+    <div class="col col-sm-6 col-md-3 col-xl-2 my-3 my-sm-0" hidden>
+        <label class="col-12 col-lg col-form-label d-none d-sm-block d-xl-none">&nbsp;</label>
+        <button type="button" 
+                (click)="abrirModalItemDetallado()"
+                class="btn btn-primary col ml-sm-1 w-100 title-case">
+            ITEM DETALLADO
+        </button>
+    </div>
+</div>
+<!-- Segunda Fila -->
+<div class="row mb-sm-2">
+    <div class="col-12 col-sm-3 col-md-3 col-lg-3 col-xl-3">
+       <div class="row">
+             <label class="col-12 col-lg-12 col-xl-6 col-form-label text-left text-truncate">
+                <span class="d-block d-xl-none d-xxl-block">Tipo de Operación:</span>
+                <span class="d-none d-xl-block d-xxl-none">Tipo Operación:</span>
+            </label>
+            <div class="col ml-0 ml-lg-1">
+            <select id="" class="form-select text-left">
+                <option value="0101">Venta interna</option>
+                <option value="0200">Exportacion de Bienes</option>
+                <option value="0201">Exportación de Servicios - Prestación servicios realizados íntegramente en el país</option>
+                <option value="0202">Exportación de Servicios - Hospedaje No Domiciliado</option>
+                <option value="0205">Exportación de Servicios - Paquete Turístico</option>
+                <option value="1001">Operación Sujeta a Detracción</option>
+                <option value="1004">Operación Sujeta a Detracción- Servicios de Transporte Carga</option>
+                <option value="2001">Operación Sujeta a Percepción</option>
+            </select>
+            </div>
+       </div>
+    </div>
+
+    <div class="col">
+        <div class="row">
+             <div class="col-12 col-lg-12 col-md-12 col-sm-12 col-xl-2 col-xxl-2 col-xs-12">
+                <label id="" class="col-form-label text-left pr-xl-4 pr-xxl-0 title-case">CLIENTE:</label>
+            </div>
+            <div class="col-12 col-md col-lg col-sm pe-0 pe-md-2">
+                 <div id="" class="col-8 input-group p-0">
+                    <input type="text" id="" class="form-control text-left" />
+                    <button id="" class="btn btn-success btn-sm btn-block" type="button">X</button>
+                </div>
+            </div>
+        </div>
+    </div>
+      <div class="col col-sm-6 col-md-3 col-xl-2 mt-2 mt-sm-0 ps-sm-2">
+        <button type="button" 
+                (click)="abrirModalRecuperar()"
+                class="btn btn-primary col w-100 text-truncate">
+            <span class="d-md-none d-lg-none d-xl-none d-xxl-block">Cliente Nuevo</span>
+            <span class="d-none d-md-block d-lg-block d-xl-block d-xxl-none">Cliente Nuevo</span>
+        </button>
+    </div>
+</div>
+
+<!-- Tercera Fila -->
+ <div class="row mb-sm-2">
+    <div class="col-12 col-sm mb-3 mb-md-0 col-lg-8">
+        <div class="row">
+            <div class="input-group col-12 ">
+                <button id="" class="btn btn-success" type="button" hidden><i class="fa fa-search"></i></button>
+                <input id="" class="form-control solo_texto ui-autocomplete-input" placeholder="Buscar producto por nombre o codigo de barras" type="text" onkeypress="" onfocus="" value="" autocomplete="off">
+                <div class="input-group-append btn-group btn-group-sm" style="z-index:0;color:#FFFFFF;">
+                    <a id="" class="btn btn-secondary btn-bordered waves-effect waves-light"><i class="fas fa-angle-double-left"></i></a>
+                    <a id="" class="btn btn-secondary btn-bordered waves-effect waves-light"><i class="fas fa-angle-double-right"></i></a>
+                    <a id="" class="btn btn-dark waves-effect waves-light" disabled>0 / 0</a>
+                    <a id="" class="btn btn-dark waves-effect waves-light px-2 pt-1">Agregar</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-12 col-md-4 col-lg-4">
+        <div class="row">
+            <div class="col-6 pl-0 pl-md-">
+                <button id="AgregarItemDetallado" type="button" class="btn btn-primary col w-100">
+                    <span class="d-block d-sm-block d-md-none d-lg-block text-truncate">Item Detallado</span>
+                    <span class="d-none d-sm-none d-md-block d-lg-none text-truncate title-case">I. DETALLADO</span>
+                </button>
+            </div>
+            <div class="col pl-1 pl-md-1">
+                 <button id="AgregarMasDatos" type="button" class="btn btn-primary col w-100">
+                    <span class="d-block">Agregar Datos</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+ </div>
+
+ <!--  -->

@@ -2,6 +2,7 @@ import { DOCUMENT } from '@angular/common'
 import { Component, EventEmitter, Inject, inject, Output,ViewChild,TemplateRef } from '@angular/core'
 import { NgbDropdownModule,NgbModal } from '@ng-bootstrap/ng-bootstrap'
 import { Store } from '@ngrx/store'
+import { Router } from '@angular/router'
 import { changetheme } from '@store/layout/layout-action'
 import { getLayoutColor } from '@store/layout/layout-selector'
 import { SimplebarAngularModule } from 'simplebar-angular'
@@ -57,7 +58,7 @@ export class TopbarComponent {
   appsChunks = splitArray([...Apps], this.chunk_size)
 
   store = inject(Store)
-
+  private router = inject(Router)
   private modalService = inject(NgbModal)
 
   supportData = {
@@ -92,7 +93,26 @@ export class TopbarComponent {
       }
     }
     else if (item.redirectTo && item.redirectTo !== "#"){
-      console.log("Navegar a:", item.redirectTo)
+      // console.log("Navegar a:", item.redirectTo)
+      if (item.redirectTo.startsWith('http://') || item.redirectTo.startsWith('https://')) {
+        if(item.target === '_blank'){
+          window.open(item.redirectTo, '_blank')
+        }else{
+          window.location.href = item.redirectTo;
+        }
+      }
+      else {
+        if(item.target === '_blank'){
+          const url = this.router.serializeUrl
+          (
+            this.router.createUrlTree([item.redirectTo])
+          );
+          window.open(url, '_blank');
+        }else 
+        {
+          this.router.navigate([item.redirectTo])
+        }
+      } 
     }
   }
 

@@ -1,0 +1,22 @@
+<!-- registro-comprobante.component.html (REMOTE - Ventas) -->
+
+<!-- ✅ Usar clase única: remote-page-header -->
+<div class="remote-page-header">
+  <h4>{{ tituloVista }}</h4>
+</div>
+
+<app-header-comprobante-registro></app-header-comprobante-registro>
+
+<form class="remote-form">
+  <div class="row">
+    <!-- Tus campos -->
+  </div>
+
+  <app-table-detalle-comprobante></app-table-detalle-comprobante>
+
+  <div class="form-actions">
+    <button (click)="emitirComprobante()" class="btn btn-success">Emitir</button>
+    <button class="btn btn-secondary">Vista Previa</button>
+    <button class="btn btn-danger" (click)="volverAVentas()">Cancelar</button>
+  </div>
+</form>
